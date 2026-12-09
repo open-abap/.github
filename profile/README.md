@@ -7,6 +7,7 @@ Fast sustainable Continuous Integration enabling Preview Deployments
 ### Extras
 * [open-abap-adt](https://github.com/open-abap/open-abap-adt) ADT REST scaffolding
 * [open-abap-bal](https://github.com/open-abap/open-abap-bal) Business Application Logging
+* [open-abap-bopf](https://github.com/open-abap/open-abap-bopf) BOPF - Business Object Processing Framework
 * [open-abap-brf](https://github.com/open-abap/open-abap-brf) 😅 BRF+
 * [open-abap-cds](https://github.com/open-abap/open-abap-cds) CDS - Core Data Services
 * [open-abap-ci](https://github.com/open-abap/open-abap-ci) Code Inspector / ATC
